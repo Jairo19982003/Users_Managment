@@ -1,0 +1,16 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de entorno
+.env
+
+# Archivos de registro
+*.log
+
+# Editor de código
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
