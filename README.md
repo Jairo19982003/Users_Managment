@@ -109,8 +109,8 @@ NODE_ENV=development
 DB_HOST=aws-1-us-east-1.pooler.supabase.com
 DB_PORT=5432
 DB_NAME=postgres
-DB_USER=postgres.kssxuhbdflfldjxszzxj
-DB_PASSWORD=YR*r6E5!+6Thxqm
+DB_USER=[Your User]
+DB_PASSWORD=[Your Password]
 
 # Clave secreta para JWT
 JWT_SECRET=mi_clave_secreta_super_segura
